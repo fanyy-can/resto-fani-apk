@@ -25,9 +25,12 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          accept-android-sdk-licenses: false
 
       - name: Accept Android SDK licenses
-        run: yes | sdkmanager --licenses || true
+        run: |
+          python3 -c "import subprocess; p=subprocess.Popen(['sdkmanager','--licenses'], stdin=subprocess.PIPE, text=True); _, _ = p.communicate('y\n'*100); exit(p.returncode)"
 
       - name: Install Android SDK components
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
