@@ -18,8 +18,8 @@ class MainActivity : ComponentActivity() {
 
     companion object {
         // Ganti alamat ini jika IP laptop berubah atau website sudah online.
-        private const val START_URL = "http://192.168.18.154/Fany_Resto/"
-        private const val LOCAL_HOST = "192.168.18.154"
+        private const val START_URL = "http://192.168.110.187/Fany_Resto/"
+        private const val LOCAL_HOST = "192.168.110.187"
     }
 
     private lateinit var webView: WebView

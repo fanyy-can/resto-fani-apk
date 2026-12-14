@@ -145,8 +145,8 @@ class MainActivity : ComponentActivity() {
 
     companion object {
         // Ganti alamat ini jika IP laptop berubah atau website sudah online.
-        private const val START_URL = "http://192.168.18.154/Fany_Resto/"
-        private const val LOCAL_HOST = "192.168.18.154"
+        private const val START_URL = "http://192.168.110.187/Fany_Resto/"
+        private const val LOCAL_HOST = "192.168.110.187"
     }
 
     private lateinit var webView: WebView
@@ -371,7 +371,7 @@ Write-Utf8NoBom "README.md" @'
 Aplikasi Android Kotlin WebView untuk website Resto Fani.
 
 - Package: `com.resto.fani`
-- Website lokal: `http://192.168.18.154/Fany_Resto/`
+- Website lokal: `http://192.168.110.187/Fany_Resto/`
 - Build APK: GitHub Actions, Java 17, Gradle 8.7.
 
 Jika IP laptop berubah, ubah `START_URL` dan `LOCAL_HOST` pada:

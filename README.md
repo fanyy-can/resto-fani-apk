@@ -3,7 +3,7 @@
 Aplikasi Android Kotlin WebView untuk website Resto Fani.
 
 - Package: `com.resto.fani`
-- Website lokal: `http://192.168.18.154/Fany_Resto/`
+- Website lokal: `http://192.168.110.187/Fany_Resto/`
 - Build APK: GitHub Actions, Java 17, Gradle 8.7.
 
 Jika IP laptop berubah, ubah `START_URL` dan `LOCAL_HOST` pada:
